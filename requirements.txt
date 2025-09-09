@@ -1,0 +1,14 @@
+numpy
+pandas
+matplotlib
+tensorflow
+ipykernel
+requests
+tqdm
+pillow
+streamlit
+uvicorn
+fastapi
+nltk
+seaborn
+scikit-learn
